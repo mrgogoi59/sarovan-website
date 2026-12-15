@@ -1,623 +1,315 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sarovan | Smart elder care in Guwahati</title>
-<meta name="description" content="Sarovan is the family member on the ground for parents in Guwahati whose children live far away. Daily calls, weekly home visits, and every update on your phone.">
+<title>Sarovan | Care management system for elders in Guwahati</title>
+<meta name="description" content="For sons and daughters in another city or abroad whose parents live in Guwahati. A weekly home visit, doctor visits, medicines and paperwork, held in one place. We hold the whole picture.">
 <link rel="canonical" href="https://sarovan.com/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/young-serif-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
 <link rel="icon" href="/assets/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/assets/sarovan-app-icon-180.png">
+<meta name="theme-color" content="#F3F7F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D1A18" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Sarovan">
 <meta property="og:url" content="https://sarovan.com/">
-<meta property="og:title" content="Sarovan | Smart elder care in Guwahati">
-<meta property="og:description" content="Sarovan is the family member on the ground for parents in Guwahati whose children live far away. Daily calls, weekly home visits, and every update on your phone.">
+<meta property="og:title" content="Sarovan | The family member on the ground">
+<meta property="og:description" content="Care management system for elders in Guwahati. We hold the whole picture.">
 <meta property="og:image" content="https://sarovan.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Sarovan: the family member on the ground, in Guwahati. With the founders, Priyanka Gogoi and Kuldeep Gogoi.">
+<meta property="og:image:alt" content="Sarovan, care management system for elders in Guwahati: the family member on the ground. With the founders, Priyanka Gogoi and Kuldeep Gogoi.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://sarovan.com/assets/og-image.png">
-<style>
-:root{
-  --bg:#F3F7F5;
-  --surface:#FFFFFF;
-  --ink:#16302B;
-  --muted:#52675F;
-  --teal:#0E5A57;
-  --teal-deep:#0A3F3D;
-  --on-teal:#FFFFFF;
-  --gold:#D9A441;
-  --gold-soft:#F7EACB;
-  --sage:#D5E6DF;
-  --line:#D6E3DE;
-  --hill-1:#BFD8CF;
-  --hill-2:#9CC3B6;
-  --hill-3:#6FA497;
-  --band-bg:#0A3F3D;
-  --band-ink:#EAF3F0;
-  --band-muted:#A9C7BF;
-  --shadow:0 18px 40px -18px rgba(10,63,61,.35);
-  --serif:"Young Serif", Georgia, "Times New Roman", serif;
-  --sans:"Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#0D1A18; --surface:#142522; --ink:#E6F0EC; --muted:#9BB2AA;
-    --teal:#5DB5A9; --teal-deep:#0A2B29; --on-teal:#06201E;
-    --gold:#E4B659; --gold-soft:#34291A; --sage:#1B3430; --line:#24403B;
-    --hill-1:#1A3531; --hill-2:#1F4540; --hill-3:#28574F;
-    --band-bg:#07211F; --band-ink:#E6F0EC; --band-muted:#8FB0A7;
-    --shadow:0 18px 40px -18px rgba(0,0,0,.6);
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#0D1A18; --surface:#142522; --ink:#E6F0EC; --muted:#9BB2AA;
-  --teal:#5DB5A9; --teal-deep:#0A2B29; --on-teal:#06201E;
-  --gold:#E4B659; --gold-soft:#34291A; --sage:#1B3430; --line:#24403B;
-  --hill-1:#1A3531; --hill-2:#1F4540; --hill-3:#28574F;
-  --band-bg:#07211F; --band-ink:#E6F0EC; --band-muted:#8FB0A7;
-  --shadow:0 18px 40px -18px rgba(0,0,0,.6);
-}
-
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
-img,svg{max-width:100%}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
-.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
-h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15;margin:0;letter-spacing:-.01em}
-h1{font-size:clamp(2.3rem,5.2vw,3.9rem)}
-h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}
-h3{font-size:1.3rem}
-p{margin:0}
-.lede{font-size:clamp(1.08rem,1.6vw,1.25rem);color:var(--muted);max-width:34em}
-
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font:600 1rem/1 var(--sans);padding:1rem 1.5rem;border-radius:999px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.btn-primary{background:var(--teal);color:var(--on-teal)}
-.btn-primary:hover{background:var(--teal-deep);color:#fff}
-.btn-ghost{border-color:var(--line);color:var(--ink);background:transparent}
-.btn-ghost:hover{border-color:var(--teal)}
-
-/* header */
-.site-header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:1rem}
-.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-family:var(--serif);font-size:1.55rem;color:var(--ink)}
-.brand img{height:34px;width:auto;display:block}
-.nav-links{display:flex;gap:1.8rem;list-style:none;margin:0;padding:0}
-.nav-links a{text-decoration:none;color:var(--muted);font-weight:500}
-.nav-links a:hover{color:var(--ink)}
-.nav .btn{padding:.75rem 1.2rem;font-size:.95rem}
-.nav-links a[aria-current="page"]{color:var(--teal);font-weight:600}
-.nav-actions{display:flex;align-items:center;gap:.5rem}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.menu{display:none}
-.menu summary{list-style:none;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
-.menu summary::-webkit-details-marker{display:none}
-.menu summary svg{width:22px;height:22px;display:block}
-.menu .i-close,.menu[open] .i-open{display:none}
-.menu[open] .i-close{display:block}
-.menu-panel{position:absolute;top:100%;left:0;right:0;margin:0;padding:.3rem 20px 1rem;list-style:none;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
-.menu-panel a{display:block;padding:.9rem 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600;font-size:1.1rem;color:var(--ink)}
-.menu-panel li:last-child a{border-bottom:0}
-.menu-panel a[aria-current="page"]{color:var(--teal)}
-@media (max-width:980px){.nav-links{display:none}.menu{display:block}}
-@media (max-width:359px){.nav .btn{padding:.7rem .8rem;font-size:.88rem}.nav .brand img{height:28px}}
-
-/* hero */
-.hero{position:relative;overflow:hidden;padding:clamp(3rem,7vw,5.5rem) 0 0}
-.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:3rem;align-items:center}
-.hero-copy{padding-bottom:185px} /* keeps every line of text above the hills */
-.hero h1{max-width:12em;font-size:min(calc(5.36vw - 4.7px),3.55rem)} /* keeps "The family member" on one line, as in the deck */
-@media (max-width:860px){.hero h1{font-size:clamp(1.7rem,calc((100vw - 40px) / 10.1),3.55rem)}}
-.hero .kicker{color:var(--teal);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:1rem}
-.hero .nowrap{white-space:nowrap}
-.hero .lede{margin-top:1.4rem}
-.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
-.enrol-note{position:relative;z-index:2;display:flex;align-items:center;gap:.7rem;margin-top:1.8rem;color:var(--muted);font-size:.98rem}
-.enrol-note .seats{display:flex}
-.enrol-note .seats span{width:26px;height:26px;border-radius:50%;border:2px solid var(--bg);margin-left:-8px;background:var(--sage)}
-.enrol-note .seats span:first-child{margin-left:0;background:var(--gold)}
-.enrol-note .seats span:nth-child(2){background:var(--hill-2)}
-.enrol-note strong{color:var(--ink)}
-
-.hero-visual{position:relative;display:flex;justify-content:center;align-items:flex-end;min-height:560px}
-.sun{position:absolute;width:360px;height:360px;border-radius:50%;background:var(--gold-soft);top:30px;left:50%;transform:translateX(-50%)}
-.sun::after{content:"";position:absolute;inset:60px;border-radius:50%;background:var(--gold);opacity:.35}
-.landscape{position:absolute;left:0;right:0;bottom:0;height:220px;pointer-events:none;z-index:0}
-.landscape svg{width:100%;height:100%;display:block}
-
-/* app screenshot */
-.app-shot{position:relative;z-index:2;width:300px;max-width:100%;margin:0 0 24px}
-.phone{background:var(--surface);border-radius:38px;padding:14px;box-shadow:var(--shadow);border:1px solid var(--line)}
-.phone video{display:block;width:100%;height:auto;aspect-ratio:720/1336;border-radius:26px;border:1px solid var(--line);background:var(--bg)}
-.screen{position:relative}
-/* an invisible button over each of the app's own four tabs in the video */
-.app-tabs{position:absolute;left:1.67%;right:1.67%;bottom:0;height:10%;display:grid;grid-template-columns:repeat(4,1fr)}
-.app-tabs[hidden]{display:none}
-.app-tabs button{padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.app-tabs button:focus-visible{outline-offset:-4px;border-radius:14px}
-.app-tabs.is-covered button{cursor:default}
-.shot-note{display:flex;align-items:center;justify-content:space-between;gap:.6rem;min-height:48px;margin-top:14px;padding:.25rem .3rem .25rem 1.1rem;border-radius:999px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);color:var(--muted);font-size:.9rem;line-height:1.3}
-.shot-note button{flex:none;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:var(--sage);color:var(--teal);display:grid;place-items:center;cursor:pointer}
-.shot-note button[hidden]{display:none}
-.shot-note button:hover{background:var(--hill-1)}
-.shot-note svg{width:18px;height:18px;fill:currentColor}
-.shot-note .i-pause,.shot-note .is-playing .i-play{display:none}
-.shot-note .is-playing .i-pause{display:block}
-
-@media (max-width:860px){
-  .hero-grid{grid-template-columns:1fr;gap:1rem}
-  .hero-copy{padding-bottom:0}
-  .hero-visual{min-height:auto;padding-top:2rem}
-  .sun{width:280px;height:280px}
-}
-
-/* distance statement */
-.distance{background:var(--surface);border-block:1px solid var(--line);padding:clamp(3rem,6vw,4.5rem) 0}
-.distance-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
-.distance h2{max-width:14em}
-.distance p{color:var(--muted);max-width:32em}
-.distance p + p{margin-top:1rem}
-@media (max-width:860px){.distance-grid{grid-template-columns:1fr;gap:1.2rem}}
-
-/* sections */
-.section{padding:clamp(4rem,8vw,6.5rem) 0}
-.section-head{max-width:40rem;margin-bottom:3rem}
-.section-head p{color:var(--muted);margin-top:1rem}
-
-/* month timeline */
-.month{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;list-style:none;margin:0;padding:0}
-.month::before{content:"";position:absolute;top:13px;left:14px;right:14px;height:2px;background:repeating-linear-gradient(90deg,var(--hill-2) 0 8px,transparent 8px 14px)}
-.month li{position:relative;padding-top:3rem}
-.dot{position:absolute;top:0;left:0;width:28px;height:28px;border-radius:50%;background:var(--bg);border:3px solid var(--teal)}
-.month li.visit .dot{background:var(--gold);border-color:var(--gold);box-shadow:0 0 0 6px var(--gold-soft)}
-.wk{font-weight:600;color:var(--muted);font-size:.92rem}
-.month h3{margin:.25rem 0 .6rem}
-.month p{color:var(--muted);font-size:.98rem}
-.checks{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.9rem;padding:0;list-style:none}
-.checks li{padding:.3rem .7rem;border-radius:999px;background:var(--gold-soft);font-size:.82rem;font-weight:600}
-.twice{margin-top:3rem;display:flex;align-items:center;gap:1rem;padding:1.2rem 1.4rem;border-radius:20px;background:var(--sage)}
-.twice svg{flex:none;width:36px;height:36px;color:var(--teal)}
-.twice p{color:var(--ink)}
-.twice span{color:var(--muted)}
-@media (max-width:860px){
-  .month{grid-template-columns:1fr;gap:2rem;padding-left:3rem}
-  .month::before{top:14px;bottom:14px;left:13px;right:auto;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--hill-2) 0 8px,transparent 8px 14px)}
-  .month li{padding-top:0}
-  .dot{left:-3rem}
-}
-
-/* between visits */
-.between{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:start}
-.between-list{list-style:none;margin:0;padding:0}
-.between-list li{display:grid;grid-template-columns:52px 1fr;gap:1.2rem;padding:1.5rem 0;border-top:1px solid var(--line)}
-.between-list li:last-child{border-bottom:1px solid var(--line)}
-.between-list .ic{width:52px;height:52px;border-radius:16px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;color:var(--teal)}
-.between-list .ic svg{width:24px;height:24px}
-.between-list p{color:var(--muted);margin-top:.3rem}
-@media (max-width:860px){.between{grid-template-columns:1fr;gap:2rem}}
-
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;counter-reset:step;list-style:none;margin:0;padding:0}
-.steps li{counter-increment:step}
-.steps li::before{content:counter(step);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--teal);color:var(--on-teal);font-family:var(--serif);font-size:1.3rem;margin-bottom:1.2rem}
-.steps p{color:var(--muted);margin-top:.5rem}
-@media (max-width:860px){.steps{grid-template-columns:1fr 1fr}}
-@media (max-width:520px){.steps{grid-template-columns:1fr}}
-
-/* safety */
-.trust{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
-.trust li{border-top:2px solid var(--gold);padding-top:1.5rem}
-.trust .ic{width:48px;height:48px;border-radius:14px;background:var(--sage);color:var(--teal);display:grid;place-items:center;margin-bottom:1rem}
-.trust .ic svg{width:24px;height:24px}
-.trust p{color:var(--muted);margin-top:.5rem}
-@media (max-width:1060px){.trust{grid-template-columns:repeat(2,1fr);gap:2.5rem 2rem}}
-@media (max-width:600px){.trust{grid-template-columns:1fr;gap:2rem}}
-.trust-note{margin-top:2.5rem;max-width:46rem;padding:1.1rem 1.4rem;border-radius:18px;background:var(--sage);color:var(--ink)}
-.trust-note a{font-weight:600}
-
-/* for the parent */
-.parent-note{display:grid;grid-template-columns:.75fr 1.25fr;gap:1rem 3rem;align-items:start;background:var(--gold-soft);border-radius:28px;padding:clamp(1.6rem,4vw,2.8rem)}
-.parent-note p{font-size:1.2rem;line-height:1.65;color:var(--ink);max-width:34em}
-.parent-note a{font-weight:700;white-space:nowrap}
-@media (max-width:860px){.parent-note{grid-template-columns:1fr}}
-
-/* founders */
-.founders{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
-.people{display:grid;gap:1.2rem}
-.person{display:grid;grid-template-columns:80px 1fr auto;gap:1.2rem;align-items:center;padding:1.3rem;background:var(--surface);border-radius:24px;border:1px solid var(--line);color:inherit;text-decoration:none;transition:border-color .2s}
-.person:hover{border-color:var(--teal)}
-.person .av{width:80px;height:80px;border-radius:50%;object-fit:cover;display:block;background:var(--sage)}
-.person .go{width:22px;height:22px;color:var(--teal)}
-.person p{color:var(--muted);font-size:.97rem;margin-top:.2rem}
-@media (max-width:860px){.founders{grid-template-columns:1fr;gap:2.5rem}}
-
-/* faq */
-.faq{max-width:760px}
-.faq details{border-top:1px solid var(--line)}
-.faq details:last-child{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;padding:1.4rem 2.5rem 1.4rem 0;font-weight:600;font-size:1.1rem;position:relative}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";position:absolute;right:6px;top:50%;width:12px;height:12px;border-right:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
-.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
-.faq details p{padding:0 0 1.4rem;color:var(--muted);max-width:40em}
-
-/* contact */
-.contact{background:var(--band-bg);color:var(--band-ink);padding:clamp(4rem,8vw,6rem) 0;position:relative;overflow:hidden}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;position:relative;z-index:1}
-.contact p.lede{color:var(--band-muted);margin-top:1rem}
-.form{background:var(--surface);color:var(--ink);border-radius:28px;padding:clamp(1.5rem,3vw,2.2rem);display:grid;gap:1rem}
-.field label{display:block;font-weight:600;font-size:.92rem;margin-bottom:.35rem}
-.field input,.field select{width:100%;font:inherit;padding:.85rem 1rem;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
-.field input:focus,.field select:focus{outline:none;border-color:var(--teal)}
-.form .btn{width:100%;margin-top:.4rem}
-.form-hint{font-size:.85rem;color:var(--muted);text-align:center}
-.form-error{font-size:.9rem;color:#B3261E;min-height:1.2em}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .form-error{color:#F2B8B5}}
-:root[data-theme="dark"] .form-error{color:#F2B8B5}
-.ripples{position:absolute;right:-120px;bottom:-160px;width:520px;height:520px;opacity:.18;color:var(--gold)}
-@media (max-width:860px){.contact-grid{grid-template-columns:1fr;gap:2.5rem}}
-
-/* floating chat */
-.chat-fab{position:fixed;right:18px;bottom:18px;z-index:30;display:inline-flex;align-items:center;gap:.55rem;padding:.9rem 1.2rem;border-radius:999px;background:var(--gold);color:#2E2006;font:700 .98rem/1 var(--sans);text-decoration:none;box-shadow:var(--shadow)}
-.chat-fab:hover{filter:brightness(1.05)}
-.chat-fab svg{width:20px;height:20px}
-@media (max-width:520px){.chat-fab span{display:none}.chat-fab{padding:1rem}}
-
-footer{padding:2.5rem 0 6rem;color:var(--muted);font-size:.92rem}
-.foot{display:grid;grid-template-columns:auto 1fr;gap:1.2rem 2rem;align-items:center}
-.foot .brand{font-size:1.25rem}
-.foot .brand img{height:28px;width:auto;display:block}
-.foot-links,.foot-contact{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;list-style:none;margin:0;padding:0}
-.foot-links{justify-content:flex-end}
-.foot-links a{color:var(--muted)}
-.foot-contact a{color:var(--ink);font-weight:600}
-.foot > p{justify-self:end}
-@media (max-width:760px){.foot{grid-template-columns:1fr}.foot-links{justify-content:flex-start}.foot > p{justify-self:start}}
-</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Sarovan","url":"https://sarovan.com/","logo":"https://sarovan.com/assets/sarovan-app-icon-180.png","description":"Care management system for elders in Guwahati.","email":"kuldeep@sarovan.com","telephone":"+91 80998 80272","areaServed":{"@type":"City","name":"Guwahati"},"founder":[{"@type":"Person","name":"Kuldeep Gogoi"},{"@type":"Person","name":"Priyanka Gogoi"}]}</script>
 </head>
 <body>
-
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <nav class="wrap nav" aria-label="Main">
-    <a class="brand" href="/" aria-label="Sarovan home">
-      <picture>
-        <source srcset="/assets/sarovan-logo-dark.svg" media="(prefers-color-scheme: dark)">
-        <img src="/assets/sarovan-logo.svg" alt="Sarovan" width="204" height="64">
-      </picture>
-    </a>
-    <ul class="nav-links">
-      <li><a href="#care">Care</a></li>
-      <li><a href="#how">How it works</a></li>
-      <li><a href="#safety">Safety</a></li>
-      <li><a href="/sample-report/">Sample report</a></li>
-      <li><a href="/about/">About us</a></li>
-      <li><a href="#faq">FAQ</a></li>
-    </ul>
+    <a class="brand" href="/" aria-label="Sarovan home"><img class="logo-light" src="/assets/sarovan-logo.svg" alt="Sarovan" width="204" height="64"><img class="logo-dark" src="/assets/sarovan-logo-dark.svg" alt="Sarovan" width="204" height="64"></a>
+    <ul class="nav-links"><li><a href="/what-we-do/">What we do</a></li><li><a href="/#how">How it works</a></li><li><a href="/about/">About us</a></li></ul>
     <div class="nav-actions">
-      <a class="btn btn-primary" href="#contact">Book a free call</a>
+      <a class="btn btn-primary" href="/#contact">Book a free call</a>
       <details class="menu">
         <summary><span class="sr-only">Menu</span><svg class="i-open" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></summary>
-        <ul class="menu-panel">
-          <li><a href="#care">Care</a></li>
-          <li><a href="#how">How it works</a></li>
-          <li><a href="#safety">Safety</a></li>
-          <li><a href="/sample-report/">Sample report</a></li>
-          <li><a href="/about/">About us</a></li>
-          <li><a href="#faq">FAQ</a></li>
-        </ul>
+        <ul class="menu-panel"><li><a href="/what-we-do/">What we do</a></li><li><a href="/#how">How it works</a></li><li><a href="/about/">About us</a></li></ul>
       </details>
     </div>
   </nav>
 </header>
 
-<main id="top">
+<main id="main">
 
-<section class="hero">
-  <div class="wrap hero-grid">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
     <div class="hero-copy">
-      <p class="kicker">Smart elder care in Guwahati</p>
-      <h1>The family member <span class="nowrap">on the ground.</span></h1>
-      <p class="lede">Your parents live in Guwahati. You live in another city or abroad. Sarovan gives them one local care manager, the same person every time. We call every day, visit every week, look after medicines and appointments, and send every update to your phone.</p>
-      <div class="hero-actions">
+      <p class="tag">Care management system for elders in Guwahati.</p>
+      <h1 id="hero-title">The family member on the ground.</h1>
+      <p class="line">We hold the whole picture.</p>
+      <p class="lede">Your parents are at home in Guwahati. You are in Bengaluru, Delhi, Pune, another city or abroad. We are there for them every week, and you know how they really are.</p>
+      <div class="actions">
         <a class="btn btn-primary" href="#contact">Book a free call</a>
-        <a class="btn btn-ghost" href="#care">See what's included</a>
+        <a class="btn btn-ghost" href="/what-we-do/">See what we do</a>
       </div>
-      <div class="enrol-note">
-        <div class="seats" aria-hidden="true"><span></span><span></span><span></span></div>
-        <p>Now taking our <strong>first families</strong>, anywhere in Guwahati</p>
-      </div>
+      <p class="first"><span class="pip" aria-hidden="true"></span>We have started with our first families in Guwahati.</p>
     </div>
+  </div>
+  <svg class="scene" viewBox="0 0 1440 640" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="river" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--river-1)"/><stop offset="1" style="stop-color:var(--river-2)"/></linearGradient>
+      <radialGradient id="glow"><stop offset="0" style="stop-color:var(--sun-glow);stop-opacity:1"/><stop offset="1" style="stop-color:var(--sun-glow);stop-opacity:0"/></radialGradient>
+      <radialGradient id="lamp"><stop offset="0" style="stop-color:var(--window);stop-opacity:.55"/><stop offset="1" style="stop-color:var(--window);stop-opacity:0"/></radialGradient>
+    </defs>
+    <g class="stars" fill="var(--glint)"><circle cx="920" cy="30" r="1.6"/><circle cx="1000" cy="60" r="2"/><circle cx="1100" cy="132" r="1.6"/><circle cx="1262" cy="50" r="2.2"/><circle cx="1330" cy="124" r="1.6"/><circle cx="1410" cy="70" r="2"/></g>
+    <circle cx="1180" cy="200" r="150" fill="url(#glow)"/>
+    <circle cx="1180" cy="200" r="56" fill="var(--sun)"/>
+    <g class="birds" fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1004 166q9-9 18 0q9-9 18 0"/><path d="M1050 140q6-6 12 0q6-6 12 0"/></g>
+    <path fill="var(--hill-far)" d="M0 470C160 452 300 456 430 438C560 420 650 390 750 364C840 340 900 334 960 330C1040 325 1080 318 1150 302C1240 282 1330 290 1440 306V640H0Z"/>
+    <path fill="var(--hill-mid)" d="M0 520C180 506 330 510 480 494C610 480 700 456 800 444C880 434 950 442 1040 432C1130 422 1240 400 1330 402C1390 404 1420 410 1440 414V640H0Z"/>
+    <path fill="url(#river)" d="M0 560C260 550 560 540 860 532C1000 528 1200 525 1440 524V604C1100 606 700 612 400 617C250 619 120 621 0 623Z"/>
+    <g stroke="var(--glint)" stroke-width="3" stroke-linecap="round" opacity=".8"><path d="M930 543h70"/><path d="M950 557h40"/><path d="M918 571h26"/><path d="M984 576h22"/></g>
+    <g fill="none" stroke="var(--hill-near)" stroke-width="3" opacity=".55"><path d="M60 552H470"/><path d="M60 552L84 538L108 552L132 538L156 552L180 538L204 552L228 538L252 552L276 538L300 552L324 538L348 552L372 538L396 552L420 538L444 552L470 538"/><path d="M84 538H470"/></g>
+    <g transform="translate(560 584)"><path fill="var(--roof)" d="M-36 0Q0 15 40 0L31 8Q0 17-28 8Z"/><path fill="var(--wall-shade)" d="M-15 0Q4-21 24 0Z"/></g>
+    <path fill="var(--hill-near)" d="M1000 640C1040 600 1100 572 1160 560C1240 546 1340 542 1440 541V640Z"/>
+    <path fill="var(--ground)" d="M0 640V627C180 620 420 618 640 626C800 632 920 634 1010 640Z"/>
+    <path fill="none" stroke="var(--wall-shade)" stroke-width="12" stroke-linecap="round" opacity=".55" d="M1240 562C1222 588 1186 610 1140 640"/>
+    <ellipse cx="1242" cy="562" rx="110" ry="6" fill="#000" opacity=".12"/>
+    <g fill="none" stroke-linecap="round">
+      <path stroke="var(--trunk)" stroke-width="5" d="M1110 566C1106 516 1102 466 1098 406"/>
+      <g stroke="var(--leaf)" stroke-width="6"><path d="M1098 406q-28-2-44 18"/><path d="M1098 406q-26-18-46-14"/><path d="M1098 406q-6-26-20-38"/><path d="M1098 406q14-24 36-28"/><path d="M1098 406q28-4 44 16"/><path d="M1098 406q16 10 22 32"/></g>
+      <path stroke="var(--trunk)" stroke-width="4" d="M1134 562C1136 524 1139 489 1142 450"/>
+      <g stroke="var(--leaf)" stroke-width="5"><path d="M1142 450q-22-2-35 14"/><path d="M1142 450q-20-14-37-11"/><path d="M1142 450q-4-21-16-30"/><path d="M1142 450q11-19 29-22"/><path d="M1142 450q22-3 35 13"/></g>
+      <path stroke="var(--trunk)" stroke-width="5" d="M1366 548C1368 506 1371 466 1374 416"/>
+      <g stroke="var(--leaf)" stroke-width="6"><path d="M1374 416q-28-2-44 18"/><path d="M1374 416q-26-18-46-14"/><path d="M1374 416q-6-26-20-38"/><path d="M1374 416q14-24 36-28"/><path d="M1374 416q28-4 44 16"/><path d="M1374 416q16 10 22 32"/></g>
+    </g>
+    <path fill="var(--roof)" d="M1156 486L1240 414L1324 486Z"/>
+    <path fill="none" stroke="var(--roof-edge)" stroke-width="6" stroke-linecap="round" d="M1156 486L1240 414"/>
+    <circle cx="1240" cy="458" r="10" fill="var(--window)"/>
+    <rect x="1174" y="484" width="132" height="72" fill="var(--wall)"/>
+    <rect x="1276" y="484" width="30" height="72" fill="var(--wall-shade)"/>
+    <rect x="1174" y="484" width="132" height="7" fill="var(--wall-shade)" opacity=".8"/>
+    <ellipse cx="1206" cy="514" rx="46" ry="36" fill="url(#lamp)"/>
+    <rect x="1190" y="500" width="34" height="27" rx="3" fill="var(--window)"/>
+    <path stroke="var(--wall-shade)" stroke-width="2.5" d="M1207 500v27M1190 513.5h34"/>
+    <rect x="1242" y="508" width="24" height="48" rx="2" fill="var(--door)"/>
+    <rect x="1166" y="554" width="148" height="8" fill="var(--wall-shade)"/>
+    <rect x="1236" y="560" width="36" height="5" fill="var(--wall-shade)"/>
+    <path fill="var(--leaf)" d="M1152 562c0-14 14-22 26-16c6-12 26-12 30 4c10-2 16 6 14 12z"/>
+    <path fill="var(--leaf)" d="M1306 560c2-12 14-18 24-12c8-10 24-6 24 8c8 0 12 6 10 8z"/>
+  </svg>
+</section>
 
-    <div class="hero-visual">
-      <div class="sun" aria-hidden="true"></div>
-      <figure class="app-shot">
-        <div class="phone">
-          <div class="screen">
-            <video id="app-video" width="720" height="1336" poster="/assets/app-walkthrough-poster.jpg" muted loop playsinline preload="none" disableremoteplayback aria-label="A video of the Sarovan family app with a sample family, Maa and Papa. It shows four screens in turn. Home: a reading outside the doctor's limits, two requests waiting for approval, the latest readings and today's home visit. Health: the emergency file, then charts of blood pressure, oxygen and sugar, and a table of all readings. Care: medicines and appointments for Maa and Papa. Records: a prescription opens and closes.">
-              <source src="/assets/app-walkthrough-2.mp4" type="video/mp4">
-            </video>
-            <div class="app-tabs" id="app-tabs" role="group" aria-label="Screens in the app video" data-cover-from="43.35" data-cover-to="46.07" hidden>
-              <button type="button" data-at="0" aria-label="Show the Home screen"></button>
-              <button type="button" data-at="13.708" aria-label="Show the Health screen"></button>
-              <button type="button" data-at="34.191" aria-label="Show the Care screen"></button>
-              <button type="button" data-at="41.458" aria-label="Show the Records screen"></button>
-            </div>
+<section class="section gap" id="gap" aria-labelledby="gap-title">
+  <div class="wrap gap-grid">
+    <div>
+      <h2 id="gap-title">Help for your parents exists. It comes in pieces.</h2>
+      <p class="lede">A doctor in one place, a lab in another. A pharmacy, a physiotherapist, a nurse for one injection. The bank, the bills, the electrician for the inverter. Each one does its part. Nobody holds the whole picture, so you end up holding it, on the phone, from another city.</p>
+      <p class="turn"><span>We hold the whole picture.</span></p>
+      <p class="lede">Every piece, kept together around your parents, by people on the ground who know them.</p>
+    </div>
+    <figure class="pieces-fig">
+      <div class="pieces whole" id="pieces">
+        <svg class="ring" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+          <circle cx="50" cy="50" r="38" fill="none" stroke="var(--gold)" stroke-width=".6"/>
+          <g stroke="var(--teal)" stroke-width=".45" opacity=".45"><path d="M50 34V19"/><path d="M61.3 38.7L71.9 28.1"/><path d="M66 50H81"/><path d="M61.3 61.3L71.9 71.9"/><path d="M50 66V81"/><path d="M38.7 61.3L28.1 71.9"/><path d="M34 50H19"/><path d="M38.7 38.7L28.1 28.1"/></g>
+        </svg>
+        <p class="core">Maa and Papa</p>
+        <span class="chip" style="--i:0;--gx:50%;--gy:12%;--px:31%;--py:14%;--r:-8deg">Pharmacy</span>
+        <span class="chip" style="--i:1;--gx:76.9%;--gy:23.1%;--px:82%;--py:9%;--r:7deg">Doctor</span>
+        <span class="chip" style="--i:2;--gx:88%;--gy:50%;--px:72%;--py:38%;--r:-12deg">Lab</span>
+        <span class="chip" style="--i:3;--gx:76.9%;--gy:76.9%;--px:88%;--py:68%;--r:9deg">Physio</span>
+        <span class="chip" style="--i:4;--gx:50%;--gy:88%;--px:63%;--py:92%;--r:-6deg">Repairs</span>
+        <span class="chip" style="--i:5;--gx:23.1%;--gy:76.9%;--px:17%;--py:89%;--r:12deg">Bills</span>
+        <span class="chip" style="--i:6;--gx:12%;--gy:50%;--px:15%;--py:62%;--r:-14deg">Bank</span>
+        <span class="chip" style="--i:7;--gx:23.1%;--gy:23.1%;--px:13%;--py:31%;--r:10deg">Nurse</span>
+      </div>
+      <div class="switch" role="group" aria-label="Show the picture">
+        <button type="button" data-state="pieces" aria-pressed="false">In pieces</button>
+        <button type="button" data-state="whole" aria-pressed="true">The whole picture</button>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="changes" aria-labelledby="changes-title">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="changes-title">What changes for you</h2>
+      <p class="lede">You stop coordinating from another city. You go back to being their son or daughter.</p>
+    </div>
+    <ul class="outs">
+      <li>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></span>
+        <div><h3>You know how they really are.</h3><p>Not just “we’re fine” on the phone. A care manager visits every week and writes down blood pressure, sugar, oxygen and pulse. Check-in calls in between, as often as you choose.</p></div>
+      </li>
+      <li>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4h12l-2 4 2 4H5"/></svg></span>
+        <div><h3>If something is off, you hear about it.</h3><p>After every visit, an update comes to you in the app and your family’s WhatsApp group. When a reading crosses the limit, we tell you, and we follow the doctor’s advice.</p></div>
+      </li>
+      <li>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></span>
+        <div><h3>Doctor visits happen, with someone beside them.</h3><p>We book the appointment and go with them. Labs collect at home, and physiotherapy comes to the house.</p></div>
+      </li>
+      <li>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="8" rx="4"/><path d="M12 8v8"/></svg></span>
+        <div><h3>Their medicines are in order.</h3><p>Tracked and refilled before they run out. A printed list at home, grouped by department and updated after every doctor visit. The doctor or pharmacist checks it for overlaps.</p></div>
+      </li>
+      <li>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-7h6v7"/></svg></span>
+        <div><h3>Their home is safer.</h3><p>We check the house for fall risks, and keep printed medicine and emergency files there.</p></div>
+      </li>
+      <li>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>
+        <div><h3>The errands stop piling up.</h3><p>Bills, bank work and pension papers, inverter repairs, and a cab when they need to go out.</p></div>
+      </li>
+    </ul>
+    <a class="more" href="/what-we-do/">See everything we do <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+
+<section class="system" id="system" aria-labelledby="system-title">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="system-title">Not a care manager. A system around your parents.</h2>
+      <p class="lede">One care manager can be kind and careful, and still forget, fall ill or move on. A system doesn’t depend on one person’s memory. Ours has four parts.</p>
+    </div>
+    <ul class="parts">
+      <li class="part">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span>
+        <h3>A person</h3>
+        <p>A care manager who visits every week, knows your parents, and goes with them to the doctor.</p>
+        <a class="who" href="/about/"><span class="faces"><img src="/assets/priyanka-400.jpg" width="400" height="400" alt="" loading="lazy"><img src="/assets/kuldeep-400.jpg" width="400" height="400" alt="" loading="lazy"></span><span>For our first families, it’s one of us. <u>Meet us</u></span></a>
+      </li>
+      <li class="part">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v3h6V3M9 11h6M9 15h4"/></svg></span>
+        <h3>A record</h3>
+        <p>Every reading from every visit. A printed medicine list and emergency file at their home. A view of their records for you, whenever you want to look.</p>
+      </li>
+      <li class="part">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.5"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M6.5 6.5l3.7 3.7M17.5 6.5l-3.7 3.7M6.5 17.5l3.7-3.7M17.5 17.5l-3.7-3.7"/></svg></span>
+        <h3>A network we run</h3>
+        <p>Medicine refills. Labs that collect at home. Physiotherapy at home. A qualified nurse when an injection is needed. A vendor or your own electrician for repairs. A cab when they need one. We book them, so you don’t have to.</p>
+      </li>
+      <li class="part">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
+        <h3>Rules we don’t break</h3>
+        <ul class="rules">
+          <li>We never judge their medicines. The doctor or pharmacist checks the list, never an AI.</li>
+          <li>If a reading crosses the limit, we tell you and follow the doctor’s advice.</li>
+          <li>The doctor decides which vaccines.</li>
+          <li>Every care manager we hire is police-verified.</li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="how-title">How it works, week by week</h2>
+      <p class="lede">A steady rhythm, so nothing depends on someone remembering.</p>
+    </div>
+    <ol class="rhythm">
+      <li class="key"><span class="dot" aria-hidden="true"></span><p class="when">Every week</p><h3>A home visit</h3><p>Blood pressure, sugar, oxygen and pulse, written down. Then an update to you, in the app and your family’s WhatsApp group.</p></li>
+      <li><span class="dot" aria-hidden="true"></span><p class="when">As often as you choose</p><h3>Check-in calls</h3><p>A call to your parents between visits. You decide how often.</p></li>
+      <li><span class="dot" aria-hidden="true"></span><p class="when">Every month</p><h3>Bills and refills</h3><p>Electricity, TV and Wi-Fi bills. Medicines refilled before they run out.</p></li>
+      <li><span class="dot" aria-hidden="true"></span><p class="when">When it comes up</p><h3>Everything else</h3><div class="tags"><span>Doctor visits, with us beside them</span><span>The medicine list, updated after each one</span><span>Lab tests at home</span><span>Physiotherapy at home</span><span>A nurse for an injection</span><span>Vaccines when due</span><span>Bank and pension papers</span><span>Inverter refills and repairs</span><span>A cab</span><span>Hospital admission during the day</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section see-band" id="app" aria-labelledby="app-title">
+  <div class="wrap app-grid">
+    <div>
+      <h2 id="app-title">What you see in the app</h2>
+      <p class="lede" style="margin-top:1rem">You don’t have to ask how the visit went. It comes to you.</p>
+      <ul class="see">
+        <li>
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
+          <div><h3>An update after every visit</h3><p>In the Sarovan app, with the readings and notes from the visit.</p></div>
+        </li>
+        <li>
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg></span>
+          <div><h3>Every reading in one place</h3><p>Blood pressure, sugar, oxygen and pulse from every visit, so you see how things are going, not just one day.</p></div>
+        </li>
+        <li>
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
+          <div><h3>A view of their records</h3><p>The medicine list, the emergency file and what’s due next, whenever you want to look.</p></div>
+        </li>
+      </ul>
+    </div>
+    <figure class="phone-fig">
+      <div class="phone" aria-hidden="true">
+        <div class="screen">
+          <div class="app-top"><span class="av">M</span><div><b>Maa and Papa</b><small>Home visit, this week</small></div></div>
+          <div class="card">
+            <p class="ch">Readings <span class="ok">Recorded</span></p>
+            <p class="row"><span>Blood pressure</span><i class="sk"></i></p>
+            <p class="row"><span>Sugar</span><i class="sk"></i></p>
+            <p class="row"><span>Oxygen</span><i class="sk"></i></p>
+            <p class="row"><span>Pulse</span><i class="sk"></i></p>
+          </div>
+          <div class="card">
+            <p class="ch">Medicine list <span class="ok">Updated</span></p>
+            <p class="dept"><span>Cardio</span><span>Neuro</span><span>Nephro</span><span>Gastro</span></p>
+          </div>
+          <div class="card">
+            <p class="ch">Notes from the visit</p>
+            <i class="sk w1"></i><i class="sk w2"></i>
           </div>
         </div>
-        <figcaption class="shot-note">
-          <span>Sample family, not real people</span>
-          <button type="button" id="app-video-toggle" aria-label="Play the app video" hidden><svg class="i-play" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg><svg class="i-pause" aria-hidden="true" viewBox="0 0 24 24"><rect x="6.5" y="5" width="4" height="14" rx="1.2"/><rect x="13.5" y="5" width="4" height="14" rx="1.2"/></svg></button>
-        </figcaption>
-      </figure>
-    </div>
-  </div>
-  <div class="landscape" aria-hidden="true">
-      <svg viewBox="0 0 1200 220" preserveAspectRatio="none">
-        <path d="M0 120 C120 70 220 60 330 95 C420 125 480 60 590 50 C700 40 760 100 860 105 C960 110 1040 70 1200 80 V220 H0Z" fill="var(--hill-1)"/>
-        <path d="M0 150 C140 115 260 120 380 140 C500 160 600 110 720 115 C860 120 950 150 1200 135 V220 H0Z" fill="var(--hill-2)"/>
-        <path d="M0 180 C200 165 400 172 600 176 C800 180 1000 168 1200 172 V220 H0Z" fill="var(--hill-3)"/>
-        <path d="M0 198 C150 192 300 204 450 198 S750 192 900 198 1100 204 1200 198" stroke="var(--bg)" stroke-width="2" fill="none" opacity=".6"/>
-      </svg>
+        <p class="bubble"><b>Family group</b>Visit done. The update is in the app.</p>
+      </div>
+      <figcaption>An illustration, with a sample family.</figcaption>
+    </figure>
   </div>
 </section>
 
-<section class="distance">
-  <div class="wrap distance-grid">
-    <h2>A phone call can't tell you if Maa is fine.</h2>
-    <div>
-      <p>You work in Bengaluru, Delhi or Pune, or abroad. Your parents are at home in Guwahati. Every call ends with "we're fine", and you're never fully sure.</p>
-      <p>Sarovan gives you someone you trust on the ground, who knows your parents by name, checks on them in person, and tells you exactly what's happening.</p>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="care">
+<section class="not" id="not" aria-labelledby="not-title">
   <div class="wrap">
-    <div class="section-head">
-      <h2>Every day, every week</h2>
-      <p>Your parents hear from us every day. Once a week it's a home visit; on the other six days, a phone call. The same person every time.</p>
-    </div>
-    <ol class="month">
-      <li>
-        <span class="dot" aria-hidden="true"></span>
-        <span class="wk">Every day</span>
-        <h3>Check-in call</h3>
-        <p>A reminder for their medicines, and a few minutes on how they're feeling and what they need.</p>
-      </li>
-      <li class="visit">
-        <span class="dot" aria-hidden="true"></span>
-        <span class="wk">Every week</span>
-        <h3>Home visit</h3>
-        <p>Your care manager comes home, checks their health and sits down for a proper conversation.</p>
-        <ul class="checks"><li>Blood pressure</li><li>Oxygen</li><li>Sugar</li></ul>
-      </li>
-      <li>
-        <span class="dot" aria-hidden="true"></span>
-        <span class="wk">After every visit</span>
-        <h3>Update on your phone</h3>
-        <p>Readings and notes from the visit, so you see trends and not just one number. Your parent's own doctor sets the safe range for each reading, and the app flags any reading outside it in amber or red.</p>
-      </li>
-      <li>
-        <span class="dot" aria-hidden="true"></span>
-        <span class="wk">Every month</span>
-        <h3>Medicines and appointments</h3>
-        <p>We refill what's running low, confirm their medicines and plan upcoming appointments.</p>
-      </li>
-    </ol>
-    <div class="twice">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7 15h10"/></svg>
-      <p>Twice a year we arrange a full set of lab tests, collected at home. <span>You pay only the lab's charges.</span></p>
-    </div>
-  </div>
-</section>
-
-<section class="section" style="padding-top:0">
-  <div class="wrap between">
-    <div>
-      <h2>Between visits, we handle the rest</h2>
-      <p class="lede" style="margin-top:1rem">The small jobs that pile up when you're far away. We take them off your list.</p>
-    </div>
-    <ul class="between-list">
-      <li>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="8" rx="4"/><path d="M12 8v8"/></svg></div>
-        <div><h3>Medicines tracked and refilled</h3><p>We keep count, reorder before they run out, and make sure the right tablets reach home.</p></div>
-      </li>
-      <li>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></div>
-        <div><h3>Doctor appointments booked</h3><p>We fix the slot, remind your parents, and share the outcome with you.</p></div>
-      </li>
-      <li>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V7l9-4 9 4v14"/><path d="M9 21v-6h6v6M12 8v4M10 10h4"/></svg></div>
-        <div><h3>Help if they need hospital care</h3><p>If a hospital stay is needed, we handle the admission process and insurance paperwork.</p></div>
-      </li>
-      <li>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div>
-        <div><h3>Bills, bank work and pension paperwork</h3><p>The annual pension Life Certificate, bank KYC, utility bills and the forms that always come at the wrong time. We sit with your parents and get them done. We never ask for OTPs, PINs or passwords, and we never handle cash. Your parents always do the last step themselves.</p></div>
-      </li>
-      <li>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6z"/><path d="M12 9v3M12 15.5v.01"/></svg></div>
-        <div><h3>Kept safe from phone scams</h3><p>We teach your parents what the common calls sound like, and they can ring us before agreeing to anything or sending money.</p></div>
-      </li>
-      <li>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-7h6v7"/></svg></div>
-        <div><h3>A home safety check</h3><p>We walk through the house looking for what causes falls: bathroom floors, loose wires, poor lighting, missing handrails. Then we tell you what to fix first.</p></div>
-      </li>
-      <li>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 3v3h6V3M12 11v5M9.5 13.5h5"/></svg></div>
-        <div><h3>An emergency file, ready in advance</h3><p>Medicines, blood group, conditions, insurance and hospital details on one page, kept current and printed for the house. So nobody is searching drawers at 2 am.</p></div>
-      </li>
-      <li>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
-        <div><h3>Updates and records on your phone</h3><p>Every visit, reading, refill and report is saved in the Sarovan family app. You can show the full picture to any doctor, on your phone. <a href="/sample-report/">See a sample monthly report</a>.</p></div>
-      </li>
+    <h2 id="not-title">What we are not</h2>
+    <ul class="nots">
+      <li><h3>Not nurses or attendants.</h3><p>When an injection is needed, we book a qualified nurse, and your family pays the nurse.</p></li>
+      <li><h3>Not their doctor.</h3><p>Their own doctors decide. We book the visits, go with them, and follow the doctor’s advice.</p></li>
+      <li><h3>Not a 24/7 emergency service yet.</h3><p>So this is what to do at night.</p></li>
     </ul>
+    <div class="night" id="night">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <p>At night, call 108 or the hospital first, then call us. We will help if we can, but we cannot promise it yet.</p>
+    </div>
   </div>
 </section>
 
-<section class="section" id="how" style="padding-top:0">
+<section class="section" id="start" aria-labelledby="start-title">
   <div class="wrap">
-    <div class="section-head">
-      <h2>How it works</h2>
-    </div>
+    <h2 id="start-title">How it starts</h2>
     <ol class="steps">
-      <li><h3>Book a free call</h3><p>Tell us about your parents and what worries you most.</p></li>
-      <li><h3>We meet them at home</h3><p>Your care manager visits, gets to know them and notes their health needs.</p></li>
-      <li><h3>Set up the app</h3><p>We add their records and medicines, using the names you call them at home, like Deuta, Baba or Papa. You get access on your phone.</p></li>
-      <li><h3>Care begins</h3><p>Visits, calls and updates start on a fixed schedule.</p></li>
+      <li><h3>Book a free call</h3><p>Tell us about your parents, and what worries you most.</p></li>
+      <li><h3>We meet your parents at home</h3><p>The first visit is to get to know them, and to set up their file and care plan.</p></li>
+      <li><h3>The weekly visits begin</h3><p>And after every visit, you get an update.</p></li>
     </ol>
-  </div>
-</section>
-
-<section class="section" id="safety" style="padding-top:0">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>How we keep your parents safe</h2>
-      <p>Letting someone into your parents' home is a big decision. Here's what you can count on.</p>
-    </div>
-    <ul class="trust">
-      <li>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></div>
-        <h3>The same face every visit</h3>
-        <p>Your parents get one care manager who knows them. Right now, that's one of the two founders.</p>
-      </li>
-      <li>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
-        <h3>Private health records</h3>
-        <p>Only the family members you add can see your parents' records in the app.</p>
-      </li>
-      <li>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></div>
-        <h3>Nothing without your say</h3>
-        <p>We check with you before ordering medicines or booking appointments.</p>
-      </li>
-      <li>
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
-        <h3>Police-verified</h3>
-        <p>Every care manager we hire is police-verified before their first visit.</p>
-      </li>
-    </ul>
-    <p class="trust-note"><strong>We are not a 24/7 emergency service yet.</strong> We will start one soon. Until then, in an emergency, call 108 first, then call us. <a href="/if-something-goes-wrong/">What we do, step by step</a>.</p>
-  </div>
-</section>
-
-<section class="section" id="parents" style="padding-top:0">
-  <div class="wrap">
-    <div class="parent-note">
-      <h2>If you are the parent</h2>
-      <p>The same person comes every week, on a fixed day. We speak Assamese, Hindi and English. The first visit is just a conversation, and nothing starts until you are comfortable. If you are ever unsure it is us, call <a href="tel:+918099880272">+91 80998 80272</a>.</p>
+    <div class="local">
+      <p>Live in Guwahati yourself, but can’t be there every week? We can help you too.</p>
+      <a href="#contact">Talk to us</a>
     </div>
   </div>
 </section>
 
-<section class="section" style="padding-top:0">
-  <div class="wrap founders">
-    <div>
-      <h2>Your care managers are the founders</h2>
-      <p class="lede" style="margin-top:1rem">We're starting with a few families, so we can visit every parent ourselves. For our first families, the two of us are the care managers.</p>
-    </div>
-    <div class="people">
-      <a class="person" href="/about/">
-        <img class="av" src="/assets/priyanka-400.jpg" width="400" height="400" alt="" loading="lazy">
-        <div><h3>Priyanka Gogoi</h3><p>Co-founder and care manager</p></div>
-        <svg class="go" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-      </a>
-      <a class="person" href="/about/">
-        <img class="av" src="/assets/kuldeep-400.jpg" width="400" height="400" alt="" loading="lazy">
-        <div><h3>Kuldeep Gogoi</h3><p>Co-founder and care manager</p></div>
-        <svg class="go" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-      </a>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="faq" style="padding-top:0">
-  <div class="wrap">
-    <div class="section-head"><h2>Questions families ask</h2></div>
-    <div class="faq">
-      <details>
-        <summary>Is this a nursing or home-help service?</summary>
-        <p>No. We don't provide nurses, maids or full-time attendants. Sarovan is care management. We keep track of your parents' health, handle the admin, and keep you informed.</p>
-      </details>
-      <details>
-        <summary>Which areas do you cover?</summary>
-        <p>All of Guwahati. Wherever your parents live in the city, we'll come to them.</p>
-      </details>
-      <details>
-        <summary>How much does it cost?</summary>
-        <p>We have one simple monthly plan that covers all regular visits, calls and support. We'll share the price on your free call, once we understand your parents' needs.</p>
-      </details>
-      <details>
-        <summary>What costs are not included?</summary>
-        <p>Medicines, lab tests, ambulances, hospital bills and full-time attendants are paid separately. We arrange these for you, but the cost is yours.</p>
-      </details>
-      <details>
-        <summary>How much hospital help is included?</summary>
-        <p>Admission, paperwork and preparing the insurance claim are included for up to 24 hours per hospital stay, twice a year. Beyond that we charge by the hour at a rate we agree with you first, and we always tell you before we start.</p>
-      </details>
-      <details>
-        <summary>What if my parent falls ill or has an emergency?</summary>
-        <p>Call or WhatsApp us. We'll speak to your parent, contact their doctor, and handle hospital admission and insurance paperwork if it's needed. We don't run an ambulance or a 24/7 emergency line yet. In an emergency, call 108 first, then call us. <a href="/if-something-goes-wrong/">Here is exactly what we do, step by step</a>.</p>
-      </details>
-      <details>
-        <summary>Will you add emergency support later?</summary>
-        <p>Yes. We will start a 24/7 emergency service soon. Until then, in an emergency, call 108 first, then call us. For everyday care, we work with the doctors your parents already see.</p>
-      </details>
-      <details>
-        <summary>Can you care for a parent who is bedridden or has memory problems?</summary>
-        <p>Yes, we can manage their care: health checks, medicines, doctor visits and updates to you. But we don't provide nurses or full-time attendants. If your parent needs daily hands-on care, we'll tell you honestly on the first call.</p>
-      </details>
-      <details>
-        <summary>Only one of my parents lives in Guwahati. Can you help?</summary>
-        <p>Yes. We care for a single parent or a couple.</p>
-      </details>
-      <details>
-        <summary>My parents don't like the idea of outside help. What then?</summary>
-        <p>That's common. Our first visit is just a friendly conversation. We get to know your parents first, and regular care starts only when they're comfortable with us.</p>
-      </details>
-      <details>
-        <summary>How soon can care start?</summary>
-        <p>As soon as your parents are ready. After our call, we visit them at home to get to know them. Regular visits and calls start once they are comfortable with us.</p>
-      </details>
-      <details>
-        <summary>Who visits if my parent's care manager is ill or away?</summary>
-        <p>The other one of us. Whoever is not your parent's care manager comes to the first visit too, so your parent knows us both. If one of us is ill or away, the other visits.</p>
-      </details>
-      <details>
-        <summary>Do you work with my parents' current doctor?</summary>
-        <p>Yes. We book appointments with the doctors your parents already trust, and we share the doctor's advice with you after every visit. We don't offer our own doctor consultations yet.</p>
-      </details>
-      <details>
-        <summary>Will you go with my parents to doctor visits?</summary>
-        <p>Yes, if you tell us 2 to 3 days before the appointment. Either way, we book it, remind your parents and share the doctor's advice with you.</p>
-      </details>
-      <details>
-        <summary>Which languages do you speak?</summary>
-        <p>Assamese, Hindi and English.</p>
-      </details>
-      <details>
-        <summary>How will I get updates?</summary>
-        <p>Through the Sarovan family app. Visit notes, health readings, refills and appointments appear there as they happen. You can add other family members too, so everyone sees the same updates. You can also call your care manager directly.</p>
-      </details>
-    </div>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <svg class="ripples" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-    <circle cx="100" cy="100" r="20"/><circle cx="100" cy="100" r="40"/><circle cx="100" cy="100" r="60"/><circle cx="100" cy="100" r="80"/><circle cx="100" cy="100" r="98"/>
-  </svg>
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <svg class="ripples" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><circle cx="100" cy="100" r="20"/><circle cx="100" cy="100" r="40"/><circle cx="100" cy="100" r="60"/><circle cx="100" cy="100" r="80"/><circle cx="100" cy="100" r="98"/></svg>
   <div class="wrap contact-grid">
     <div>
-      <h2>Talk to us about your parents</h2>
-      <p class="lede">We'll tell you honestly whether Sarovan is right for your family.</p>
+      <h2 id="contact-title">Talk to us about your parents</h2>
+      <p class="lede">We’ll tell you honestly whether Sarovan is right for your family.</p>
+      <ul class="direct">
+        <li><a href="tel:+918099880272"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span>+91 80998 80272<small>Call or WhatsApp</small></span></a></li>
+        <li><a href="mailto:kuldeep@sarovan.com"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span>kuldeep@sarovan.com<small>Email</small></span></a></li>
+      </ul>
     </div>
     <form class="form" id="enquiry" novalidate>
       <div class="field">
@@ -630,149 +322,49 @@ footer{padding:2.5rem 0 6rem;color:var(--muted);font-size:.92rem}
       </div>
       <div class="field">
         <label for="f-city">Where you live</label>
-        <input id="f-city" name="city" placeholder="e.g. Bengaluru" autocomplete="address-level2">
+        <input id="f-city" name="city" placeholder="For example, Bengaluru" autocomplete="address-level2">
       </div>
       <div class="field">
-        <label for="f-area">Your parents' area in Guwahati</label>
-        <input id="f-area" name="area" placeholder="e.g. Beltola">
+        <label for="f-area">Your parents’ area in Guwahati</label>
+        <input id="f-area" name="area" placeholder="For example, Chandmari">
       </div>
       <div class="field">
-        <label for="f-time">Best day and time to call, in your own time</label>
-        <input id="f-time" name="time" placeholder="e.g. Sat 9 am, California">
+        <label for="f-time">Best time to call you, in your own time zone</label>
+        <input id="f-time" name="time" placeholder="For example, Saturday morning">
       </div>
       <p class="form-error" id="f-error" role="alert"></p>
-      <button class="btn btn-primary" type="submit">Send on WhatsApp</button>
-      <p class="form-hint">This opens WhatsApp with your message ready to send.</p>
+      <button class="btn btn-gold" type="submit">Send on WhatsApp</button>
+      <p class="form-hint">This opens WhatsApp with your message ready. Nothing is sent until you press send.</p>
     </form>
   </div>
 </section>
 
 </main>
 
-<footer>
+<footer class="site-foot">
   <div class="wrap foot">
-    <a class="brand" href="/" aria-label="Sarovan home">
-      <picture>
-        <source srcset="/assets/sarovan-logo-dark.svg" media="(prefers-color-scheme: dark)">
-        <img src="/assets/sarovan-logo.svg" alt="Sarovan" width="204" height="64">
-      </picture>
-    </a>
-    <ul class="foot-links">
-      <li><a href="/sample-report/">Sample report</a></li>
-      <li><a href="/if-something-goes-wrong/">If something goes wrong</a></li>
-      <li><a href="/about/">About us</a></li>
-      <li><a href="/privacy/">Your data</a></li>
-    </ul>
-    <ul class="foot-contact">
-      <li><a href="tel:+918099880272">+91 80998 80272</a></li>
-      <li><a href="mailto:sarovan.care@gmail.com">sarovan.care@gmail.com</a></li>
-    </ul>
-    <p>&copy; 2026 Sarovan</p>
+    <div class="lock">
+      <a class="brand" href="/" aria-label="Sarovan home"><img class="logo-light" src="/assets/sarovan-logo.svg" alt="Sarovan" width="204" height="64"><img class="logo-dark" src="/assets/sarovan-logo-dark.svg" alt="Sarovan" width="204" height="64"></a>
+      <p>Care management system for elders in Guwahati.</p>
+      <p class="line">We hold the whole picture.</p>
+    </div>
+    <nav aria-label="Footer">
+      <h2>Pages</h2>
+      <ul><li><a href="/what-we-do/">What we do</a></li><li><a href="/#how">How it works</a></li><li><a href="/about/">About us</a></li><li><a href="/privacy/">Your data</a></li></ul>
+    </nav>
+    <div>
+      <h2>Talk to us</h2>
+      <ul><li><a href="tel:+918099880272">+91 80998 80272</a></li><li><a href="mailto:kuldeep@sarovan.com">kuldeep@sarovan.com</a></li><li><a href="https://wa.me/918099880272?text=Hi%20Sarovan%2C%20I%27d%20like%20to%20know%20more%20about%20care%20for%20my%20parents%20in%20Guwahati." target="_blank" rel="noopener">WhatsApp</a></li></ul>
+    </div>
+    <p class="copy">&copy; 2026 Sarovan, Guwahati</p>
   </div>
 </footer>
 
-<a class="chat-fab" id="chat-fab" href="#contact" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+<a class="chat-fab" href="https://wa.me/918099880272?text=Hi%20Sarovan%2C%20I%27d%20like%20to%20know%20more%20about%20care%20for%20my%20parents%20in%20Guwahati." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/></svg>
   <span>Chat on WhatsApp</span>
 </a>
 
-<script>
-// Replace with your WhatsApp business number: country code + number, digits only.
-const WHATSAPP_NUMBER = "918099880272";
-
-document.getElementById("chat-fab").href =
-  "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent("Hi Sarovan, I'd like to know more about care for my parents in Guwahati.");
-
-document.getElementById("enquiry").addEventListener("submit", function (e) {
-  e.preventDefault();
-  const name = document.getElementById("f-name").value.trim();
-  const city = document.getElementById("f-city").value.trim();
-  const area = document.getElementById("f-area").value.trim();
-  const phone = document.getElementById("f-phone").value.trim();
-  const time = document.getElementById("f-time").value.trim();
-  const err = document.getElementById("f-error");
-  if (!name) {
-    err.textContent = "Enter your name so we know who to call.";
-    document.getElementById("f-name").focus();
-    return;
-  }
-  err.textContent = "";
-  let msg = "Hi Sarovan, I'm " + name;
-  if (city) msg += " from " + city;
-  msg += ". My parents live in Guwahati";
-  if (area) msg += " (" + area + ")";
-  msg += ". I'd like a call about your care plan.";
-  if (phone) msg += " My number: " + phone + ".";
-  if (time) msg += " Best day and time to call: " + time + ".";
-  const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg);
-  const w = window.open(url, "_blank", "noopener");
-  if (!w) window.location.href = url;
-});
-
-document.querySelectorAll(".menu a").forEach(function (a) {
-  a.addEventListener("click", function () { a.closest("details").removeAttribute("open"); });
-});
-document.addEventListener("keydown", function (e) {
-  var m = document.querySelector(".menu[open]");
-  if (e.key === "Escape" && m) { m.removeAttribute("open"); m.querySelector("summary").focus(); }
-});
-
-// The app video in the top section. It plays only while it is on screen, and not at all
-// for visitors who have asked their device for less motion or less data. The round
-// button beside "Sample family" plays and pauses it. The four tabs in it jump to a screen.
-(function () {
-  var v = document.getElementById("app-video"), b = document.getElementById("app-video-toggle");
-  if (!v || !b || !v.play) return;
-  var lessMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var lessData = navigator.connection && navigator.connection.saveData;
-  var wanted = !lessMotion && !lessData, onScreen = false;
-  function sync() {
-    if (wanted && onScreen) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
-    else v.pause();
-  }
-  function show() {
-    var playing = !v.paused;
-    b.classList.toggle("is-playing", playing);
-    b.setAttribute("aria-label", playing ? "Pause the app video" : "Play the app video");
-  }
-  v.addEventListener("play", show);
-  v.addEventListener("pause", show);
-  b.addEventListener("click", function () { wanted = v.paused; sync(); });
-  b.hidden = false;
-  show();
-  // The four tabs at the bottom of the video are the app's own: Home, Health, Care and
-  // Records. An invisible button lies over each. A tap jumps to the start of that screen
-  // and the video plays on from there. For visitors who asked for less motion, a still
-  // video stays still on that screen until they press play. While the open record covers
-  // the tabs in the video, the buttons do nothing.
-  var tabs = document.getElementById("app-tabs");
-  if (tabs) {
-    var coverFrom = +tabs.getAttribute("data-cover-from"), coverTo = +tabs.getAttribute("data-cover-to");
-    var covered = function () { return v.currentTime >= coverFrom && v.currentTime < coverTo; };
-    var jump = function (at) {
-      var seek = function () { v.removeEventListener("loadedmetadata", seek); try { v.currentTime = at; } catch (e) {} };
-      if (v.readyState > 0) seek();
-      else {
-        v.addEventListener("loadedmetadata", seek);
-        if (lessMotion) { v.preload = "auto"; v.load(); }
-      }
-      if (v.paused && !lessMotion) { wanted = true; sync(); }
-    };
-    tabs.addEventListener("click", function (e) {
-      var t = e.target;
-      while (t && t !== tabs && t.tagName !== "BUTTON") t = t.parentNode;
-      if (!t || t === tabs || covered()) return;
-      jump(+t.getAttribute("data-at"));
-    });
-    // only the mouse pointer's shape; the check above is what stops a press
-    v.addEventListener("timeupdate", function () { tabs.classList.toggle("is-covered", covered()); });
-    tabs.hidden = false;
-  }
-  if ("IntersectionObserver" in window) {
-    // Counted as on screen once a fifth of it shows. (Browsers disagree on isIntersecting below the threshold.)
-    new IntersectionObserver(function (entries) { onScreen = entries[entries.length - 1].intersectionRatio >= 0.19; sync(); }, { threshold: 0.2 }).observe(v);
-  } else { onScreen = true; sync(); }
-})();
-</script>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
