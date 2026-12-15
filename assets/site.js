@@ -45,7 +45,8 @@
 
   // The Today / With Sarovan picture on the home page. On a computer both
   // panels sit side by side. On a phone the script shows one at a time: it
-  // always opens on Today, and visitors tap With Sarovan to see it.
+  // always opens on Today, and visitors tap With Sarovan (at the top, or the
+  // button at the bottom of Today) to see it.
   const diagram = document.querySelector(".diagram");
   if (diagram) {
     const flipButtons = diagram.querySelectorAll(".flip button");
@@ -55,6 +56,13 @@
       flipButtons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.show === which)));
     };
     flipButtons.forEach((b) => b.addEventListener("click", () => showPanel(b.dataset.show)));
+    // The button at the bottom of Today: switch, then go back up to the top of the picture.
+    const toWith = diagram.querySelector(".to-with");
+    if (toWith) toWith.addEventListener("click", () => {
+      showPanel("with");
+      const lessMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      diagram.scrollIntoView({ behavior: lessMotion ? "auto" : "smooth", block: "start" });
+    });
     diagram.classList.add("js-switch");
     showPanel("today");
   }
