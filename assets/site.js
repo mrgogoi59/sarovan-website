@@ -1,6 +1,6 @@
 // Sarovan: the little script every page shares.
-// The site works without it; this adds the WhatsApp form, the menu's small
-// conveniences and the "pieces" picture on the home page.
+// The site works without it; this adds the WhatsApp form and closes the
+// mobile menu neatly.
 {
   // WhatsApp number: country code + number, digits only.
   const WHATSAPP_NUMBER = "918099880272";
@@ -43,33 +43,38 @@
     if (e.key === "Escape" && open) { open.removeAttribute("open"); open.querySelector("summary").focus(); }
   });
 
-  // The pieces picture. Without this script it shows the whole picture.
-  // With it, the pieces start scattered and gather once the picture is on
-  // screen. The two buttons switch between the states at any time.
-  const pieces = document.getElementById("pieces");
-  if (pieces) {
-    const buttons = document.querySelectorAll(".switch button");
-    let auto = null;
-    let piecesWatch = null;
-    const show = (whole) => {
-      pieces.classList.toggle("whole", whole);
-      buttons.forEach((b) => b.setAttribute("aria-pressed", String((b.dataset.state === "whole") === whole)));
+  // The Today / With Sarovan picture on the home page. On a computer both
+  // panels sit side by side. On a phone the script shows one at a time with a
+  // switch: it starts on Today and turns to With Sarovan once the picture is
+  // on screen. For visitors who asked for less motion it starts on With Sarovan.
+  const diagram = document.querySelector(".diagram");
+  if (diagram) {
+    const flipButtons = diagram.querySelectorAll(".flip button");
+    let flipTimer = null;
+    let flipWatch = null;
+    const showPanel = (which) => {
+      diagram.classList.toggle("on-today", which === "today");
+      diagram.classList.toggle("on-with", which === "with");
+      flipButtons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.show === which)));
     };
-    buttons.forEach((b) => b.addEventListener("click", () => {
-      if (auto) { clearTimeout(auto); auto = null; }
-      if (piecesWatch) piecesWatch.disconnect();
-      show(b.dataset.state === "whole");
+    flipButtons.forEach((b) => b.addEventListener("click", () => {
+      if (flipTimer) { clearTimeout(flipTimer); flipTimer = null; }
+      if (flipWatch) { flipWatch.disconnect(); flipWatch = null; }
+      showPanel(b.dataset.show);
     }));
-    const still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (!still && "IntersectionObserver" in window) {
-      show(false);
-      piecesWatch = new IntersectionObserver((entries) => {
+    diagram.classList.add("js-switch");
+    const lessMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (lessMotion || !("IntersectionObserver" in window)) {
+      showPanel("with");
+    } else {
+      showPanel("today");
+      flipWatch = new IntersectionObserver((entries) => {
         if (entries.some((x) => x.isIntersecting)) {
-          piecesWatch.disconnect();
-          auto = setTimeout(() => show(true), 700);
+          flipWatch.disconnect(); flipWatch = null;
+          flipTimer = setTimeout(() => showPanel("with"), 1800);
         }
-      }, { threshold: 0.55 });
-      piecesWatch.observe(pieces);
+      }, { threshold: 0.35 });
+      flipWatch.observe(diagram.querySelector(".compare"));
     }
   }
 }
