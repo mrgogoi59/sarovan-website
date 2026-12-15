@@ -44,37 +44,18 @@
   });
 
   // The Today / With Sarovan picture on the home page. On a computer both
-  // panels sit side by side. On a phone the script shows one at a time with a
-  // switch: it starts on Today and turns to With Sarovan once the picture is
-  // on screen. For visitors who asked for less motion it starts on With Sarovan.
+  // panels sit side by side. On a phone the script shows one at a time: it
+  // always opens on Today, and visitors tap With Sarovan to see it.
   const diagram = document.querySelector(".diagram");
   if (diagram) {
     const flipButtons = diagram.querySelectorAll(".flip button");
-    let flipTimer = null;
-    let flipWatch = null;
     const showPanel = (which) => {
       diagram.classList.toggle("on-today", which === "today");
       diagram.classList.toggle("on-with", which === "with");
       flipButtons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.show === which)));
     };
-    flipButtons.forEach((b) => b.addEventListener("click", () => {
-      if (flipTimer) { clearTimeout(flipTimer); flipTimer = null; }
-      if (flipWatch) { flipWatch.disconnect(); flipWatch = null; }
-      showPanel(b.dataset.show);
-    }));
+    flipButtons.forEach((b) => b.addEventListener("click", () => showPanel(b.dataset.show)));
     diagram.classList.add("js-switch");
-    const lessMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (lessMotion || !("IntersectionObserver" in window)) {
-      showPanel("with");
-    } else {
-      showPanel("today");
-      flipWatch = new IntersectionObserver((entries) => {
-        if (entries.some((x) => x.isIntersecting)) {
-          flipWatch.disconnect(); flipWatch = null;
-          flipTimer = setTimeout(() => showPanel("with"), 1800);
-        }
-      }, { threshold: 0.35 });
-      flipWatch.observe(diagram.querySelector(".compare"));
-    }
+    showPanel("today");
   }
 }
