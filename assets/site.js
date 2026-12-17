@@ -66,4 +66,13 @@
     diagram.classList.add("js-switch");
     showPanel("today");
   }
+
+  // A link to a question (like /what-we-do/#night) opens that answer.
+  const openFromHash = () => {
+    const target = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const box = target && target.closest("details");
+    if (box) box.open = true;
+  };
+  openFromHash();
+  window.addEventListener("hashchange", openFromHash);
 }
