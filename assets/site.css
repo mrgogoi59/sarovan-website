@@ -142,6 +142,7 @@ p{margin:0}
 
 /* the gap: today, and with Sarovan */
 .gap{background:var(--surface);border-bottom:1px solid var(--line)}
+.gap .answer{color:var(--ink);font-weight:600}
 .compare{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.4rem;margin-top:3rem;align-items:stretch}
 @media (max-width:860px){.compare{grid-template-columns:minmax(0,1fr)}}
 .flow{--c:color-mix(in srgb,var(--ink) 32%,transparent);--s:dashed;margin:0;border-radius:28px;padding:clamp(1.2rem,3vw,2rem);display:flex;flex-direction:column;align-items:center;background:var(--bg);border:1.5px dashed var(--line)}
