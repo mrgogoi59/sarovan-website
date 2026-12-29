@@ -75,4 +75,22 @@
   };
   openFromHash();
   window.addEventListener("hashchange", openFromHash);
+
+  // The explainer video on the home page. It loads nothing until the visitor
+  // presses play. Until then, Chrome ignores a click on the picture itself, so
+  // a clear sheet over the picture starts the video on the first click or tap.
+  // Once it plays, the sheet is gone and the player's own controls do the rest.
+  const film = document.querySelector(".explainer video");
+  if (film) {
+    const veil = document.createElement("div");
+    veil.className = "explainer-veil";
+    veil.setAttribute("aria-hidden", "true");
+    const lift = () => veil.remove();
+    veil.addEventListener("click", () => {
+      const started = film.play();
+      if (started && started.catch) started.catch(lift);
+    });
+    film.addEventListener("play", lift, { once: true });
+    film.parentNode.appendChild(veil);
+  }
 }

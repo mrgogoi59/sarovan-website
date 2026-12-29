@@ -237,6 +237,22 @@ a.chip:hover{background:var(--gold-soft)}
 @media (max-width:1040px){.parts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:620px){.parts{grid-template-columns:minmax(0,1fr)}}
 
+/* the explainer video: a phone-shaped player under the How it works heading.
+   It loads nothing until the visitor presses play (preload="none" in the page). */
+.explainer{margin:2.6rem 0 0;display:grid;justify-items:center;gap:1.1rem}
+.explainer-phone{--pad:13px;position:relative;max-width:100%;background:var(--surface);border:1px solid var(--line);border-radius:42px;padding:var(--pad);box-shadow:var(--shadow)}
+.explainer video{display:block;height:clamp(400px,70vh,720px);width:auto;aspect-ratio:9/16;object-fit:cover;border-radius:30px;background:var(--sage)}
+.explainer figcaption{font-size:.95rem;color:var(--muted);text-align:center}
+/* added by site.js until the first play: covers the picture, not the control bar */
+.explainer-veil{position:absolute;inset:var(--pad) var(--pad) calc(var(--pad) + 76px);cursor:pointer}
+/* small screens: two short caption lines, so the caption stays clear of the WhatsApp button */
+@media (max-width:720px){.explainer figcaption{max-width:13em;text-wrap:balance}}
+/* phones: the player takes the full width */
+@media (max-width:480px){
+  .explainer-phone{--pad:8px;width:100%;border-radius:32px}
+  .explainer video{width:100%;height:auto;border-radius:24px}
+}
+
 /* the rhythm */
 .rhythm{position:relative;list-style:none;margin:3rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.8rem}
 .rhythm::before{content:"";position:absolute;top:13px;left:14px;right:14px;height:2px;background:repeating-linear-gradient(90deg,var(--teal) 0 8px,transparent 8px 15px);opacity:.45}
